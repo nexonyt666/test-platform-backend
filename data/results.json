@@ -1,0 +1,24 @@
+[
+  {
+    "id": "1773126434967",
+    "userId": "1773122961365",
+    "email": "abu123@gmail.com",
+    "score": 0,
+    "total": 30,
+    "violations": 3,
+    "status": "cancelled",
+    "variantLabel": "Информатика — Вариант 2",
+    "createdAt": "2026-03-10T07:07:14.967Z"
+  },
+  {
+    "id": "1773126435031",
+    "userId": "1773122961365",
+    "email": "abu123@gmail.com",
+    "score": 0,
+    "total": 30,
+    "violations": 3,
+    "status": "cancelled",
+    "variantLabel": "Информатика — Вариант 2",
+    "createdAt": "2026-03-10T07:07:15.031Z"
+  }
+]
